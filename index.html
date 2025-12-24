@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Abu Saeed – Data Analyst, SQL, Python, Power BI, Excel, Data Visualization, Business Intelligence">
+  <title>Abu Saeed | Data Analyst</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXXXXXX-X"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-XXXXXXXXX-X');
+  </script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container nav-container">
+    <div class="logo">Abu Saeed</div>
+
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="resume.html">Resume</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <div class="container hero-content">
+    <h1>Abu Saeed</h1>
+    <h2>Data Analyst | SQL | Python | Power BI</h2>
+    <p>Turning raw data into actionable business insights.</p>
+
+    <div class="cta-buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="assets/resume.pdf" class="btn secondary" download>Download Resume</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section reveal">
+  <div class="container two-column">
+    <div>
+      <h3>About Me</h3>
+      <p>I am a Data Analyst skilled in SQL, Python, Excel, and Power BI. I transform complex data into actionable insights to support business decisions.</p>
+      <p><strong>Education:</strong> Bachelor’s degree in Software Engineering</p>
+    </div>
+
+    <div class="strengths">
+      <ul>
+        <li>✔ Analytical Thinking</li>
+        <li>✔ Business Problem Solving</li>
+        <li>✔ Data Storytelling</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="section reveal">
+  <div class="container">
+    <h3>Skills</h3>
+    <div class="skills-grid">
+      <div class="skill-card"><h4>Programming</h4><p>Python, SQL, R</p></div>
+      <div class="skill-card"><h4>Analysis</h4><p>Pandas, NumPy, Excel</p></div>
+      <div class="skill-card"><h4>Visualization</h4><p>Power BI, Tableau</p></div>
+      <div class="skill-card"><h4>Databases</h4><p>MySQL, PostgreSQL</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section reveal">
+  <div class="container">
+    <h3>Projects</h3>
+    <div id="projectList"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE SECTION -->
+<section id="experience" class="section reveal">
+  <div class="container">
+    <h3>Experience</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h4>Data Analyst Intern</h4>
+        <span>Company Name | 2024</span>
+        <p>Built dashboards, automated reports, and analyzed business KPIs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section reveal">
+  <div class="container">
+    <h3>Contact</h3>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <textarea id="message" placeholder="Message" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+    <p id="response"></p>
+
+    <div class="socials">
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+      <a href="mailto:youremail@example.com">Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Abu Saeed. All rights reserved.</p>
+  <button id="backToTop">↑</button>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/projects.js"></script>
+</body>
+</html>
